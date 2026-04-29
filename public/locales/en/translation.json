@@ -1,0 +1,173 @@
+{
+  "buy": "Buy",
+  "blog": "Blog",
+  "about": "About",
+  "contacts": "Contact",
+  "consultation": "Book a consultation",
+  "cat1": "Category number one",
+  "cat_dubai": "Apartments in Dubai",
+  "cat25": "Category number twenty five",
+  "hero_lorem": "LOREM IPSUM",
+  "hero_title_1": "Welcome Home",
+  "hero_title_2": "Luxury",
+  "hero_to": "To",
+  "book_consultation": "Book a consultation",
+  "info_num_1": "01",
+  "info_title_1": "Lorem Ipsum",
+  "info_subtitle_1": "Dolorem apset",
+  "info_num_2": "02",
+  "info_title_2": "Lorem Ipsum",
+  "info_subtitle_2": "Dolorem apset",
+  "info_num_3": "03",
+  "info_title_3": "Lorem Ipsum",
+  "info_subtitle_3": "Dolorem apset",
+  "latest_projects": "Latest projects",
+  "all": "All",
+  "building": "Building",
+  "interior": "Interior",
+  "view_all": "View all projects",
+  "project_dubai": "Dubai",
+  "see_project": "See project",
+  "our_expertise": "Our expertise",
+  "expertise_title": "\"The best apartment in Dubai\" we will find your dream",
+  "expertise_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse nibh massa, euismod ut libero id, blandit posuere augue. Morbi porta volutpat diam egestas ultrices. Phasellus tempus fringilla neque, nec viverra orci tristique vel. In efficitur vehicula magna, varius pellentesque nisl vehicula vel. Aenean vel sem ac elit commodo finibus in nec massa. Nulla facilisi. Nulla vestibulum venenatis sollicitudin. Etiam auctor mollis justo eu tincidunt. Aliquam varius varius tortor. Cras id venenatis sem. Quisque ut risus ex. Sed et tempor massa. Praesent ac eros hendrerit, congue justo ac, molestie urna. Fusce nec neque vitae dolor dapibus elementum. Maecenas nec orci quis sem condimentum dapibus varius a lorem. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "quote_text": "\"Don't limit yourself. Many people limit themselves to what they think they can do. You can go as far as your mind lets you. What you believe, remember, you can achieve.\"",
+  "quote_author": "Mary Kay Ash",
+  "long_text_1": "Sed in sem pellentesque, eleifend erat vitae, tincidunt turpis. Pellentesque augue elit, rutrum sit amet commodo vel, porta quis purus. Nullam faucibus, odio eu bibendum auctor, eros dolor aliquet purus, sit amet pellentesque neque est id tortor. In egestas, erat a dapibus dapibus, mi augue ornare lorem, nec pretium ligula purus nec tellus. Aenean a scelerisque nisi. Nullam pretium fermentum nunc, feugiat placerat urna rutrum eget. Nullam mattis justo consequat risus. Donec imperdiet enim id efficitur pharetra. Nam sollicitudin at est eget auctor. Ut sed ante quis nulla tincidunt auctor. Quisque accumsan pretium tincidunt. Etiam viverra ultrices est vitae suscipit. Pellentesque elementum purus non nisl pharetra consequat. Nunc in venenatis orci.",
+  "long_text_2": "Vivamus non diam vel lorem efficitur mattis in gravida ante. Ut ullamcorper dapibus ante, eu tincidunt orci feugiat vel. Curabitur eget lectus lectus. Pellentesque malesuada, felis at accumsan interdum, nisl mi fermentum est, eu suscipit dui lorem a dui. Aliquam rhoncus risus in leo vestibulum efficitur. Suspendisse tortor quam, faucibus a lacinia a, bibendum vitae quam. Suspen disse et metus et orci rutrum dictum eu eu nibh. Suspendisse blandit in diam in rhoncus. Nam volutpat hendrerit enim, sed aliquet quam gravida at. Nullam dictum sagittis nisi, eu porta sem mollis eu. Nulla faucibus sed ipsum sed sodales. Curabitur varius iaculis felis, in aliquet sem suscipit quis. Ut vulputate, magna ac bibendum elementum, nulla magna tincidunt urna, a venenatis dolor arcu sed leo. ",
+  "contact_title": "Contact us",
+  "contact_subtitle": "Do you have any questions?",
+  "send": "Send",
+  "useful_articles": "Useful articles",
+  "view_all_articles": "View all articles",
+  "article_date": "July 03, 2023",
+  "article_title": "Discover Architecture",
+  "article_desc": "Projects for many large domestic and foreign corporations, enterprises in many fields such",
+  "learn_more": "Learn more",
+  "faq_title": "FAQ",
+  "faq_1": "The largest and oldest Quotations Page on the Web with about 30 categories",
+  "faq_2": "A huge collection of inspirational quotes, thoughts of greatest minds in history",
+  "faq_3": "Quotations from the great works of literature",
+  "faq_4": "Read quotes and sayings from famous people in history",
+  "faq_5": "Collected quotes from Albert Einstein",
+  "erw":"Projects for many large domestic and foreign corporations, enterprises in many fields such as: finance, banking, F&B, education, communication.",
+
+
+  "footer": {
+    "buy": "Buy",
+    "services": "Services",
+    "information": "Information",
+    "about": "About company",
+    "contact": "Contact",
+    "consultation": "Book a consultation",
+    "copyright": "Copyright © 2022 Dubai Realty",
+    "menu_buy": ["Apartment in Dubai", "House in Dubai", "Apartments in Dubai", "Loft in Dubai", "Penthouse in Dubai", "Villa in Dubai"],
+    "menu_services": ["Property management in Dubai, UAE", "Sell property in Dubai, UAE", "Rent property in Dubai, UAE", "Investments in Dubai, UAE", "Real estate for cryptocurrency in Dubai", "Moving to Dubai, UAE"],
+    "menu_info": ["Video", "Podcasts", "Laws", "Questions and answers", "Books", "Articles"],
+    "menu_about": ["Jobs", "Story", "Licenses", "Why are we", "Real estate agency"]
+  },
+
+
+  "apartments": {
+    "category": "Category number twenty five",
+    "rent": "Rent",
+    "title_main": "Furnished Apartments",
+    "title_sub": "in Dubai",
+    "breadcrumb": "Main > Services > Rent > Furnished Apartments in Dubai",
+    "service_label": "Service",
+    "service_name": "Buying property in Dubai",
+    "content_title": "Real estate investment in Dubai, UAE",
+    "text_p1": "This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact it can trigger self-censoring.",
+    "text_p2": "One touch of a red-hot stove is usually all we need to avoid that kind of discomfort in the future. The same is true as we experience the emotional sensation of stress from our first instances of social rejection or ridicule. We quickly learn to fear and thus automatically avoid potentially stressful situations of all kinds, including the most common of all:"
+  },
+
+
+  "section2": {
+    "title": "Methods for Everyone",
+    "p1": "Everything along the way, to and from, fascinated her: every pebble, ant, stick, leaf, blade of grass, and crack in the sidewalk was something to be picked up, looked at, tasted, smelled, and shaken. Everything was interesting to her. She knew nothing. I knew everything...been there, done that. She was in the moment, I was in the past. She was mindful. I was mindless.",
+    "p2": "One touch of a red-hot stove is usually all we need to avoid that kind of discomfort in the future. The same is true as we experience the emotional sensation of stress from our first instances of social rejection or ridicule. We quickly learn to fear and thus automatically avoid potentially stressful situations of all kinds, including the most common of all: making mistakes.",
+    "quote": "Our greatest weakness lies in giving up. The most certain way to succeed is always to try just one more time. emotional sensation of stress from our firs",
+    "author": "Paul",
+    "status": "Elite Author"
+  },
+
+
+  "section3": {
+    "stats": [
+      { "value": "20", "label": "YEARS\nWORKING" },
+      { "value": "7", "label": "TALANTED\nMANAGERS" },
+      { "value": "100+", "label": "COMPLITLY\nPROJECTS" }
+    ],
+    "challenge": {
+      "title": "Challenge",
+      "text": "To and from, fascinated her: every pebble, ant, stick, leaf, blade of grass, and crack in the sidewalk was something to be picked up, looked at, tasted, smelled, and shaken. Everything was interesting to her. She knew nothing. I knew everything...been there, done that. She was in the moment, I was in the past. She was mindful. I was mindless."
+    },
+    "alongWay": {
+      "title": "Everything along the way",
+      "text": "One touch of a red-hot stove is usually all we need to avoid that kind of discomfort in the future. The same is true as we experience the emotional sensation of stress from our first instances of social rejection or ridicule. We quickly learn to fear and thus automatically avoid potentially stressful situations of all kinds, including the most common of all: making mistakes."
+    },
+    "points": [
+      "Everything along the way, to and from, fascinated her: every pebble, ant, stick, leaf, blade of grass, and crack in the sidewalk was something to be picked up, looked at, tasted, smelled, and shaken. ",
+      "Everything was interesting to her. She knew nothing. I knew everything…been there, done that. She was in the moment, I was in the past. She was mindful. I was mindless.",
+      "One touch of a red-hot stove is usually all we need to avoid that kind of discomfort in the future. The same is true as we experience the emotional sensation of stress from our first instances of social rejection or ridicule. ",
+      "We quickly learn to fear and thus automatically avoid potentially stressful situations of all kinds, including the most common of all: making mistakes."
+    ]
+  },
+
+
+  "contact": {
+    "question": "Do you have any questions?",
+    "title": "Contact us",
+    "placeholder": "Enter your mail",
+    "send": "Send"
+  },
+  "table": {
+    "header": {
+      "package": "Included in the package",
+      "complete": "Complete management",
+      "partial": "Partial control"
+    },
+    "rows": [
+      "Real estate advertising",
+      "Search for tenants",
+      "Conclusion of a lease agreement",
+      "Getting paid",
+      "Key handover",
+      "Payment processing",
+      "Dealing with repair requests",
+      "DEWA connection (electricity/water)",
+      "Registration of the rental agreement Ejari",
+      "Separate administrator",
+      "Detailed inspection of the object",
+      "Property preparation before arrival",
+      "Reporting",
+      "Repair Request Management",
+      "Repair management"
+    ]
+  },
+  "propose": {
+    "title": "We will also propose",
+    "viewAll": "View all services",
+    "cardTitle": "Mortgage Registration",
+    "cardDesc": "A person applying for a mortgage in the United Arab Emirates must meet the following requirements",
+    "learnMore": "Learn more"
+  },
+
+
+  "contac": {
+    "title": "Contact",
+    "city": "Dubai,",
+    "country": "UAE",
+    "email": "Email:",
+    "follow": "Follow us:",
+    "work_hours": "Work Hours:",
+    "hours_val": "Monday - Friday : 08:00 - 17:00",
+    "form_title": "Be in touch with us",
+    "name": "Name",
+    "mail_label": "Email *",
+    "subject": "Subject",
+    "message": "Message *",
+    "submit": "SUBMIT"
+  }
+
+}
